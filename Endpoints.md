@@ -38,12 +38,12 @@
     ```json
     {
       "data": {
-        "id": "2",
+        "id": "director.id",
         "type": "director",
         "attributes": {
-          "email": "dbrophy720@gmail.com",
-          "token": "1234234",
-          "google_id": "64563456"
+          "email": "director.id",
+          "token": "director.token",
+          "google_id": "director.google_id"
         }
       }
     }
@@ -67,12 +67,12 @@
     ```json
     {
       "data": {
-        "id": "1",
+        "id": "artist.id",
         "type": "artist",
         "attributes": {
-          "username": "satan",
-          "password_digest": "ijlsfn9348htr9p8whrgt8sd",
-          "director_id": "2"
+          "username": "artist.username",
+          "password_digest": "artist.password_digest",
+          "director_id": "director.id"
         }
       }
     }
@@ -85,36 +85,36 @@
     ```json
     {
       "data": {
-        "id": "2",
+        "id": "director.id",
         "type": "director_artist",
         "attributes": {
-          "email": "jacobmarcareer@gmail.com",
-          "token": "66666",
-          "google_id": "12345",
+          "email": "director.email",
+          "token": "director.token",
+          "google_id": "director.google_id",
           "artists": [
             {
-              "id": 1,
-              "username": "satan",
-              "password_digest": "$2a$12$2s0flg/3kZsGxP0FKhUCVewY9uRPk5oPygtDbuku6xyPBxP8bAtBO",
-              "director_id": 2,
-              "created_at": "2021-09-18T01:11:55.627Z",
-              "updated_at": "2021-09-18T01:11:55.627Z"
+              "id": "artist1.id",
+              "username": "artist1.username",
+              "password_digest": "artist1.password_digest",
+              "director_id": "director.id",
+              "created_at": "artist1.created_at",
+              "updated_at": "artist1.updated_at"
             },
             {
-              "id": 2,
-              "username": "medusa",
-              "password_digest": "$2a$12$4ukcW0KCCDelglicO34ErOPGuuAd7kch23Iy911lSRVnIm.lxjUAm",
-              "director_id": 2,
-              "created_at": "2021-09-18T01:11:55.907Z",
-              "updated_at": "2021-09-18T01:11:55.907Z"
+              "id": "artist2.id",
+              "username": "artist2.username",
+              "password_digest": "artist2.password_digest",
+              "director_id": "director.id",
+              "created_at": "artist2.created_at",
+              "updated_at": "artist2.updated_at"
             },
             {
-              "id": 3,
-              "username": "xena",
-              "password_digest": "$2a$12$yhUaag9hOklpRseTx65wf.CilzbBUWsy/kPicHtDcb6RTVU5L/exu",
-              "director_id": 2,
-              "created_at": "2021-09-18T01:11:56.181Z",
-              "updated_at": "2021-09-18T01:11:56.181Z"
+              "id": "artist3.id",
+              "username": "artist3.username",
+              "password_digest": "artist3.password_digest",
+              "director_id": "director.id",
+              "created_at": "artist3.created_at",
+              "updated_at": "artist3.updated_at"
             }
           ]
         }
