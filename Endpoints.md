@@ -171,12 +171,12 @@
     ```json
     {
       "data": {
-        "id": "1",
+        "id": "artist.id",
         "type": "artist",
         "attributes": {
           "username": "Updated username if updated",
           "password_digest": "Updated digest if password updated",
-          "director_id": "2"
+          "director_id": "director.id"
         }
       }
     }
