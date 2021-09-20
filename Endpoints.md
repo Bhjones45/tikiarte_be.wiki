@@ -17,12 +17,12 @@
     ```json
     {
       "data": {
-        "id": "2",
+        "id": "director.id",
         "type": "director",
         "attributes": {
-          "email": "dbrophy720@gmail.com",
-          "token": "1234234",
-          "google_id": "64563456"
+          "email": "director.email",
+          "token": "director.token",
+          "google_id": "director.google_id"
         }
       }
     }
