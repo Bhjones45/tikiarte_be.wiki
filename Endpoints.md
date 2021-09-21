@@ -195,7 +195,7 @@
 
   * Response:
   ```json
-  { data: { url: "url" } }
+  { "data": { "url": "url" } }
   ```
 
 ## Error Handling
