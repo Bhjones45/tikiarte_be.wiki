@@ -187,6 +187,17 @@
 
   * Response: Response will not return anything in the body, only a `204` for the status code
 
+## Inspiration Station Endpoint
+
+* Get random Inspiration Station image url: `get /api/v1/inspiration`
+
+  * Need: Just call on the endpoint
+
+  * Response:
+  ```json
+  { data: { url: "url" } }
+  ```
+
 ## Error Handling
 
 * If making any endpoint call for a record that does not exist (example: `get /api/v1/directors/1/artists/5` when an artist with id of `5` does not exist), the following will always be returned as a JSON object:
