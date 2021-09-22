@@ -204,7 +204,7 @@
           "username": "username",
           "images": [
             {
-              "id": 'image1.id
+              "id": 'image1.id'
               "status": 'image1.status',
               "description": 'image1.description',
               "tags": 'image1.tag',
@@ -214,7 +214,7 @@
               "updated_at": "image1.updated_at"
             },
             {
-              "id": 'image2.id
+              "id": 'image2.id'
               "status": 'image2.status',
               "description": 'image2.description',
               "tags": 'image2.tag',
@@ -224,7 +224,7 @@
               "updated_at": "image2.updated_at"
             },
             {
-              "id": 'image3.id
+              "id": 'image3.id'
               "status": 'image3.status',
               "description": 'image3.description',
               "tags": 'image3.tag',
