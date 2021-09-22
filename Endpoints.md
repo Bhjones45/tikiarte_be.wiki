@@ -215,7 +215,7 @@
           "description": "Updated description if description updated",
           "tags": "Updated tags if tags updated",
           "title": "Updated title if title updated",
-          "artist_id": "director.id"
+          "artist_id": "artist_id"
         }
       }
     }
