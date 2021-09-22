@@ -204,34 +204,34 @@
           "username": "username",
           "images": [
             {
-              "id": 'image1_id
-              "status": 'image1_status',
-              "description": 'image1_description',
-              "tags": 'image1_tag',
-              "title": 'image1_title',
-              "artist_id": "artist_id",
-              "created_at": "image1_created_at",
-              "updated_at": "image1_updated_at"
+              "id": 'image1.id
+              "status": 'image1.status',
+              "description": 'image1.description',
+              "tags": 'image1.tag',
+              "title": 'image1.title',
+              "artist_id": "artist.id",
+              "created_at": "image1.created_at",
+              "updated_at": "image1.updated_at"
             },
             {
-              "id": 'image2_id
-              "status": 'image2_status',
-              "description": 'image2_description',
-              "tags": 'image2_tag',
-              "title": 'image2_title',
-              "artist_id": "artist_id",
-              "created_at": "image2_created_at",
-              "updated_at": "image2_updated_at"
+              "id": 'image2.id
+              "status": 'image2.status',
+              "description": 'image2.description',
+              "tags": 'image2.tag',
+              "title": 'image2.title',
+              "artist_id": "artist.id",
+              "created_at": "image2.created_at",
+              "updated_at": "image2.updated_at"
             },
             {
-              "id": 'image3_id
-              "status": 'image3_status',
-              "description": 'image3_description',
-              "tags": 'image3_tag',
-              "title": 'image3_title',
-              "artist_id": "artist_id",
-              "created_at": "image3_created_at",
-              "updated_at": "image3_updated_at"
+              "id": 'image3.id
+              "status": 'image3.status',
+              "description": 'image3.description',
+              "tags": 'image3.tag',
+              "title": 'image3.title',
+              "artist_id": "artist.id",
+              "created_at": "image3.created_at",
+              "updated_at": "image3.updated_at"
             }
           ]
         }
