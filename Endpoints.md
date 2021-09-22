@@ -204,31 +204,31 @@
           "username": "username",
           "images": [
             {
-              "id": 'image1.id'
-              "status": 'image1.status',
-              "description": 'image1.description',
-              "tags": 'image1.tag',
-              "title": 'image1.title',
+              "id": "image1.id"
+              "status": "image1.status",
+              "description": "image1.description",
+              "tags": "image1.tag",
+              "title": "image1.title",
               "artist_id": "artist.id",
               "created_at": "image1.created_at",
               "updated_at": "image1.updated_at"
             },
             {
-              "id": 'image2.id'
-              "status": 'image2.status',
-              "description": 'image2.description',
-              "tags": 'image2.tag',
-              "title": 'image2.title',
+              "id": "image2.id,
+              "status": "image2.status",
+              "description": "image2.description",
+              "tags": "image2.tag",
+              "title": "image2.title",
               "artist_id": "artist.id",
               "created_at": "image2.created_at",
               "updated_at": "image2.updated_at"
             },
             {
-              "id": 'image3.id'
-              "status": 'image3.status',
-              "description": 'image3.description',
-              "tags": 'image3.tag',
-              "title": 'image3.title',
+              "id": "image3.id",
+              "status": "image3.status",
+              "description": "image3.description",
+              "tags": "image3.tag",
+              "title": "image3.title",
               "artist_id": "artist.id",
               "created_at": "image3.created_at",
               "updated_at": "image3.updated_at"
