@@ -204,34 +204,34 @@
           "username": "username",
           "images": [
             {
-              "id": 'image_1_id
-              "status": 'image_1_status',
-              "description": 'image_1_description',
-              "tags": 'image_1_tag',
-              "title": 'image_1_title',
+              "id": 'image1_id
+              "status": 'image1_status',
+              "description": 'image1_description',
+              "tags": 'image1_tag',
+              "title": 'image1_title',
               "artist_id": "artist_id",
-              "created_at": "image_1_created_at",
-              "updated_at": "image_1_updated_at"
+              "created_at": "image1_created_at",
+              "updated_at": "image1_updated_at"
             },
             {
-              "id": 'image_2_id
-              "status": 'image_2_status',
-              "description": 'image_2_description',
-              "tags": 'image_2_tag',
-              "title": 'image_2_title',
+              "id": 'image2_id
+              "status": 'image2_status',
+              "description": 'image2_description',
+              "tags": 'image2_tag',
+              "title": 'image2_title',
               "artist_id": "artist_id",
-              "created_at": "image_2_created_at",
-              "updated_at": "image_2_updated_at"
+              "created_at": "image2_created_at",
+              "updated_at": "image2_updated_at"
             },
             {
-              "id": 'image_3_id
-              "status": 'image_3_status',
-              "description": 'image_3_description',
-              "tags": 'image_3_tag',
-              "title": 'image_3_title',
+              "id": 'image3_id
+              "status": 'image3_status',
+              "description": 'image3_description',
+              "tags": 'image3_tag',
+              "title": 'image3_title',
               "artist_id": "artist_id",
-              "created_at": "image_3_created_at",
-              "updated_at": "image_3_updated_at"
+              "created_at": "image3_created_at",
+              "updated_at": "image3_updated_at"
             }
           ]
         }
