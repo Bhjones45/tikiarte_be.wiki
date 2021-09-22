@@ -190,6 +190,55 @@
 
 ## Artist image endpoints
 
+* Get all Artist's Images Endpoint: `get /api/v1/artists/:artist_id/images`
+
+  * Need: Just the `:artist_id` in the uri
+
+  * Response:
+    ```json
+    {
+      "data": {
+        "id": "artist_id",
+        "type": "artist_image",
+        "attributes": {
+          "username": "username",
+          "images": [
+            {
+              "id": 'image_1_id
+              "status": 'image_1_status',
+              "description": 'image_1_description',
+              "tags": 'image_1_tag',
+              "title": 'image_1_title',
+              "artist_id": "artist_id",
+              "created_at": "image_1_created_at",
+              "updated_at": "image_1_updated_at"
+            },
+            {
+              "id": 'image_2_id
+              "status": 'image_2_status',
+              "description": 'image_2_description',
+              "tags": 'image_2_tag',
+              "title": 'image_2_title',
+              "artist_id": "artist_id",
+              "created_at": "image_2_created_at",
+              "updated_at": "image_2_updated_at"
+            },
+            {
+              "id": 'image_3_id
+              "status": 'image_3_status',
+              "description": 'image_3_description',
+              "tags": 'image_3_tag',
+              "title": 'image_3_title',
+              "artist_id": "artist_id",
+              "created_at": "image_3_created_at",
+              "updated_at": "image_3_updated_at"
+            }
+          ]
+        }
+      }
+    }
+    ```
+
 * Update Artist Image Endpoint: `get /api/v1/artists/:id/images/:id`
 
   * Need: The `:artist_id` and `:id` in the uri as well as any/all of the following:
