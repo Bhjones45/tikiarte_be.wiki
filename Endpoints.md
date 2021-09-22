@@ -198,6 +198,53 @@
   { "data": { "url": "url" } }
   ```
 
+## Public Gallery Endpoint
+
+* Get All Public Gallery Images: `get /api/v1/public_gallery`
+
+  * Need: Just call on the endpoint
+
+  * Response:
+  ```json
+  {
+    "data": [
+      {
+        "id": "26",
+        "type": "public_gallery",
+        "attributes": {
+          "status": "public",
+          "tags": "tag",
+          "title": "panda",
+          "description": "To answer power with power, the Jedi way this is",
+          "artist_id": 26
+        }
+      },
+      {
+        "id": "25",
+        "type": "public_gallery",
+        "attributes": {
+          "status": "public",
+          "tags": "tag",
+          "title": "camel",
+          "description": "Difficult to see. Always in motion is the future...",
+          "artist_id": 25
+        }
+      },
+      {
+        "id": "24",
+        "type": "public_gallery",
+        "attributes": {
+          "status": "public",
+          "tags": "tag",
+          "title": "kangaroo",
+          "description": "Through the Force, things you will see. Other places. The future - the past. Old friends long gone.",
+          "artist_id": 24
+        }
+      },
+    ]
+  }
+  ```
+
 ## Error Handling
 
 * If making any endpoint call for a record that does not exist (example: `get /api/v1/directors/1/artists/5` when an artist with id of `5` does not exist), the following will always be returned as a JSON object:
