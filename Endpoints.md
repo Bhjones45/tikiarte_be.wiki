@@ -214,7 +214,7 @@
               "updated_at": "image1.updated_at"
             },
             {
-              "id": "image2.id,
+              "id": "image2.id",
               "status": "image2.status",
               "description": "image2.description",
               "tags": "image2.tag",
