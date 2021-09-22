@@ -187,6 +187,46 @@
 
   * Response: Response will not return anything in the body, only a `204` for the status code
 
+
+## Artist image endpoints
+
+* Update Artist Image Endpoint: `get /api/v1/artists/:id/images/:id`
+
+  * Need: The `:artist_id` and `:id` in the uri as well as any/all of the following:
+    ```ruby
+    {
+      image: {
+        status: 'status',
+        description: 'description',
+        tags: 'tag',
+        title: 'title'
+      }
+    }
+    ```
+
+  * Response:
+    ```json
+    {
+      "data": {
+        "id": "image_id",
+        "type": "image",
+        "attributes": {
+          "status": "Updated status if updated",
+          "description": "Updated description if description updated",
+          "tags": "Updated tags if tags updated",
+          "title": "Updated title if title updated",
+          "artist_id": "director.id"
+        }
+      }
+    }
+    ```
+* Delete Artist's Image Endpoint: `delete /api/v1/artists/:id/images/:id`
+
+  * Need: Just the `:artist_id` and `:id` in the uri
+
+  * Response: Response will not return anything in the body, only a `204` for the status code
+
+
 ## Inspiration Station Endpoint
 
 * Get random Inspiration Station image url: `get /api/v1/inspiration`
