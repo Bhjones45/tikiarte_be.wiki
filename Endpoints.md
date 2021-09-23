@@ -188,7 +188,37 @@
   * Response: Response will not return anything in the body, only a `204` for the status code
 
 
-## Artist image endpoints
+## Artist Image Endpoints
+
+* Create Artist Image Endpoint: `post /api/v1/artists/:artist_id/images`
+
+  * Need: The `artist_id` in the uri as well as:
+
+    ```ruby
+    {
+      title: 'status',
+      description: 'description',
+      image: 'signed_blob_id'
+    }
+    ```
+
+  * Response:
+    ```json
+    {
+      "data": [
+       {
+        "id": "image1_id",
+        "type": "image",
+        "attributes": {
+           "status": "image1.status",
+           "description": "image1.description",
+           "tags": "image1.tag",
+           "title": "image1.title",
+           "artist_id": "artist.id",
+           "upload_url": "upload_url",
+          }
+        }
+    ```
 
 * Get all Artist's Images Endpoint: `get /api/v1/artists/:artist_id/images`
 
@@ -208,6 +238,7 @@
            "title": "image1.title",
            "artist_id": "artist.id",
            "upload_url": "upload_url",
+          }
         },
         {
         "id": "image2_id",
@@ -219,6 +250,7 @@
            "title": "image1.title",
            "artist_id": "artist.id",
            "upload_url": "upload_url",
+          }
         },
         {
         "id": "image3_id",
@@ -230,6 +262,7 @@
            "title": "image1.title",
            "artist_id": "artist.id",
            "upload_url": "upload_url",
+          }
         }
       ]
     }
